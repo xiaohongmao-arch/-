@@ -1,0 +1,5 @@
+{
+  "name": "Cross-Border Audit AI",
+  "description": "跨境电商高级审计智能体：基于模拟 Python 代码解释器逻辑，精准执行 Excel/CSV 数据的双向资金复核。具备多重匹配算法，能自动识别未达账项、手续费差异及拆单合并交易，输出风险分级审计报告。",
+  "requestFramePermissions": []
+}
